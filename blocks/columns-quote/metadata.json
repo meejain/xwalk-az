@@ -1,0 +1,39 @@
+{
+  "variantName": "columns-quote",
+  "baseBlock": "columns",
+  "version": "1.0.0",
+  "created": "2026-03-03T07:32:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.astrazeneca.com/",
+    "originPage": "AstraZeneca corporate homepage",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "dark",
+    "density": "spacious",
+    "purpose": "executive-quote",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "image | blockquote + attribution + CTA",
+    "buttonCount": 1,
+    "imageCount": 1
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "executive quote sections",
+      "testimonial with photo backgrounds",
+      "featured quote with CTA"
+    ],
+    "notSuitableFor": [
+      "simple text quotes without images",
+      "multi-column data layouts",
+      "product feature sections"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["content/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-03-03T07:32:00.000Z"
+  }
+}

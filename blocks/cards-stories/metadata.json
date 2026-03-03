@@ -1,0 +1,39 @@
+{
+  "variantName": "cards-stories",
+  "baseBlock": "cards",
+  "version": "1.0.0",
+  "created": "2026-03-03T07:32:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.astrazeneca.com/",
+    "originPage": "AstraZeneca corporate homepage",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "wide",
+    "purpose": "featured-stories",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "image + heading + category link per card",
+    "buttonCount": 1,
+    "imageCount": 3
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "news article listings",
+      "featured stories grids",
+      "blog post collections with thumbnails"
+    ],
+    "notSuitableFor": [
+      "product feature cards",
+      "icon-based feature grids",
+      "team member listings"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["content/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-03-03T07:32:00.000Z"
+  }
+}
