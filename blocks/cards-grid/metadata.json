@@ -1,0 +1,39 @@
+{
+  "variantName": "cards-grid",
+  "baseBlock": "cards",
+  "version": "1.0.0",
+  "created": "2026-03-03T07:32:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.astrazeneca.com/",
+    "originPage": "AstraZeneca corporate homepage",
+    "blockPosition": "bottom"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "mixed",
+    "density": "compact",
+    "purpose": "content-grid",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "image + heading/link per card",
+    "buttonCount": 0,
+    "imageCount": 6
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "content grids with mixed card types",
+      "homepage content collections",
+      "link-focused content grids"
+    ],
+    "notSuitableFor": [
+      "single article features",
+      "data-heavy content",
+      "form-based layouts"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["content/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-03-03T07:32:00.000Z"
+  }
+}

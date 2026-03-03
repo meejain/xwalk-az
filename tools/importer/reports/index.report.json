@@ -1,0 +1,15 @@
+{
+  "status": "success",
+  "url": "https://www.astrazeneca.com/",
+  "path": "index",
+  "timestamp": "2026-03-03T09:38:21.833Z",
+  "title": "AstraZeneca - Research-Based BioPharmaceutical Company",
+  "template": "homepage",
+  "blocks": [
+    "hero-corporate",
+    "columns-mission",
+    "cards-stories",
+    "columns-quote",
+    "cards-grid"
+  ]
+}

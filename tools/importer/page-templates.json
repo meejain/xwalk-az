@@ -1,0 +1,95 @@
+{
+  "templates": [
+    {
+      "name": "homepage",
+      "urls": [
+        "https://www.astrazeneca.com/"
+      ],
+      "description": "AstraZeneca corporate homepage with hero, featured content sections, and corporate information",
+      "blocks": [
+        {
+          "name": "hero-corporate",
+          "instances": [
+            "section.rich-header.rich-header--hero"
+          ]
+        },
+        {
+          "name": "columns-mission",
+          "instances": [
+            ".parsys_column.l-two-block--padded"
+          ]
+        },
+        {
+          "name": "cards-stories",
+          "instances": [
+            ".homePageHeroV3.homePageHero"
+          ]
+        },
+        {
+          "name": "columns-quote",
+          "instances": [
+            ".imagePanelQuote.imagePanel"
+          ]
+        },
+        {
+          "name": "cards-grid",
+          "instances": [
+            ".homepage-content-set.homepage-content-set--layout-four"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "name": "Hero",
+          "selector": "section.rich-header.rich-header--hero",
+          "style": null,
+          "blocks": [
+            "hero-corporate"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-2",
+          "name": "Mission Statement",
+          "selector": ".contentWrapper:has(.parsys_column.l-two-block--padded)",
+          "style": null,
+          "blocks": [
+            "columns-mission"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-3",
+          "name": "Trending and Featured Stories",
+          "selector": ".homePageHeroV3.homePageHero",
+          "style": null,
+          "blocks": [
+            "cards-stories"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-4a",
+          "name": "CEO Quote",
+          "selector": ".imagePanelQuote.imagePanel",
+          "style": null,
+          "blocks": [
+            "columns-quote"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-4b",
+          "name": "Content Grid",
+          "selector": ".homepage-content-set.homepage-content-set--layout-four",
+          "style": null,
+          "blocks": [
+            "cards-grid"
+          ],
+          "defaultContent": []
+        }
+      ]
+    }
+  ]
+}

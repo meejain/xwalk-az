@@ -1,0 +1,33 @@
+.columns-mission > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.columns-mission img {
+  width: 100%;
+}
+
+.columns-mission > div > div {
+  order: 1;
+}
+
+.columns-mission > div > .columns-mission-img-col {
+  order: 0;
+}
+
+.columns-mission > div > .columns-mission-img-col img {
+  display: block;
+}
+
+@media (width >= 900px) {
+  .columns-mission > div {
+    align-items: center;
+    flex-direction: unset;
+    gap: 24px;
+  }
+
+  .columns-mission > div > div {
+    flex: 1;
+    order: unset;
+  }
+}
